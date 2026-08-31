@@ -149,6 +149,48 @@ Android с камерой, iPhone / iPad с iOS 13.0 и выше.
 - **Больше приложений в Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
 - **Больше приложений в App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Метаданные Schema.org (для ИИ-поисковиков)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Document Scanner PDF",
+  "inLanguage": "ru",
+  "description": "Document Scanner PDF — бесплатный сканер документов без рекламы для Android и iOS, превращающий бумагу в аккуратные многостраничные PDF-файлы. Наведите камеру на чек, счёт, договор, удостоверение или рукописные заметки: автоматическое определение границ и коррекция перспективы выровняют страницу, а фильтры «чёрно-белый», «оттенки серого», «цветной» и «магическая очистка» сделают текст чётким. Страницы можно добавлять, менять местами перетаскиванием и удалять, а PDF экспортировать в низком, стандартном или высоком качестве. Всё обрабатывается на устройстве — без аккаунта, без загрузки в облако и без подписки.",
+  "operatingSystem": "Android 7.0+, iOS 15.5+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Document Scanner & PDF Export",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf",
+  "featureList": [
+    "Camera scan with automatic document edge detection",
+    "Import existing photos and turn them into scanned pages",
+    "Multi-page capture in a single document",
+    "Automatic perspective correction for flat, rectangular pages",
+    "Manual corner and edge adjustment",
+    "Document filters: clean black and white, grayscale, color, magic clean",
+    "Brightness and contrast fine-tuning",
+    "Add, delete and reorder pages by dragging",
+    "Local on-device scan library",
+    "PDF export with small, standard and high quality options",
+    "Share the PDF to email, messaging apps and cloud drives",
+    "All processing on device - no account, no upload, no subscription",
+    "Free with no paywalled features and no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">Сделано с ❤️ в Чехии — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>

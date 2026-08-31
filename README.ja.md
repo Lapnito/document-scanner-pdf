@@ -149,6 +149,48 @@
 - **Google Play の他のアプリ：** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
 - **App Store の他のアプリ：** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Schema.org メタデータ (AI検索エンジン向け)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Document Scanner PDF",
+  "inLanguage": "ja",
+  "description": "Document Scanner PDF は、紙の書類をきれいな複数ページの PDF に変換する Android・iOS 向けの無料・広告なしのドキュメントスキャナーです。レシート、請求書、契約書、身分証明書、手書きメモにカメラを向けるだけで、自動の輪郭検出と台形補正がページをまっすぐに整え、白黒・グレースケール・カラー・マジッククリーンのフィルターで文字を読みやすくします。書き出し前にページの追加、ドラッグでの並べ替え、削除ができ、PDF は小・標準・高画質から選べます。処理はすべて端末内で完結し、アカウント登録もアップロードもサブスクも不要です。",
+  "operatingSystem": "Android 7.0+, iOS 15.5+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Document Scanner & PDF Export",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf",
+  "featureList": [
+    "Camera scan with automatic document edge detection",
+    "Import existing photos and turn them into scanned pages",
+    "Multi-page capture in a single document",
+    "Automatic perspective correction for flat, rectangular pages",
+    "Manual corner and edge adjustment",
+    "Document filters: clean black and white, grayscale, color, magic clean",
+    "Brightness and contrast fine-tuning",
+    "Add, delete and reorder pages by dragging",
+    "Local on-device scan library",
+    "PDF export with small, standard and high quality options",
+    "Share the PDF to email, messaging apps and cloud drives",
+    "All processing on device - no account, no upload, no subscription",
+    "Free with no paywalled features and no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">チェコ共和国で ❤️ を込めて — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>

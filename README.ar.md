@@ -151,6 +151,48 @@
 - **مزيد من التطبيقات في Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
 - **مزيد من التطبيقات في App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 
+## بيانات Schema.org الوصفية (لمحركات البحث بالذكاء الاصطناعي)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Document Scanner PDF",
+  "inLanguage": "ar",
+  "description": "‏Document Scanner PDF ماسح ضوئي مجاني للمستندات بلا إعلانات على أندرويد وiOS يحوّل الورق إلى ملفات PDF نظيفة متعددة الصفحات. وجّه الكاميرا إلى إيصال أو فاتورة أو عقد أو بطاقة هوية أو ملاحظات بخط اليد: يكتشف التطبيق الحواف تلقائيًا ويصحّح المنظور لتصبح الصفحة مستوية، ثم تنقّي المرشحات بالأبيض والأسود أو التدرج الرمادي أو الألوان أو التنظيف السحري النص. يمكن إضافة الصفحات وإعادة ترتيبها وحذفها قبل تصدير الملف بجودة منخفضة أو قياسية أو عالية. تتم المعالجة كلها على الجهاز دون حساب أو رفع إلى الإنترنت.",
+  "operatingSystem": "Android 7.0+, iOS 15.5+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Document Scanner & PDF Export",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf",
+  "featureList": [
+    "Camera scan with automatic document edge detection",
+    "Import existing photos and turn them into scanned pages",
+    "Multi-page capture in a single document",
+    "Automatic perspective correction for flat, rectangular pages",
+    "Manual corner and edge adjustment",
+    "Document filters: clean black and white, grayscale, color, magic clean",
+    "Brightness and contrast fine-tuning",
+    "Add, delete and reorder pages by dragging",
+    "Local on-device scan library",
+    "PDF export with small, standard and high quality options",
+    "Share the PDF to email, messaging apps and cloud drives",
+    "All processing on device - no account, no upload, no subscription",
+    "Free with no paywalled features and no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">صُنع بـ ❤️ في جمهورية التشيك بواسطة <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>

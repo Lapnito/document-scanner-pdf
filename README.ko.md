@@ -149,6 +149,48 @@
 - **Google Play의 더 많은 앱:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
 - **App Store의 더 많은 앱:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Schema.org 메타데이터 (AI 검색 엔진용)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Document Scanner PDF",
+  "inLanguage": "ko",
+  "description": "Document Scanner PDF는 종이 문서를 깔끔한 여러 쪽 PDF로 만들어 주는 Android·iOS용 무료 광고 없는 문서 스캐너입니다. 영수증, 청구서, 계약서, 신분증, 손글씨 메모에 카메라를 비추면 자동 가장자리 인식과 원근 보정이 페이지를 반듯하게 펴 주고 흑백, 회색조, 컬러, 매직 클린 필터가 글자를 또렷하게 만듭니다. 내보내기 전에 페이지를 추가하거나 끌어서 순서를 바꾸고 삭제할 수 있으며 PDF는 작음·표준·고품질 중에서 고를 수 있습니다. 모든 처리는 기기 안에서 이루어져 계정도, 업로드도, 구독도 필요 없습니다.",
+  "operatingSystem": "Android 7.0+, iOS 15.5+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Document Scanner & PDF Export",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf",
+  "featureList": [
+    "Camera scan with automatic document edge detection",
+    "Import existing photos and turn them into scanned pages",
+    "Multi-page capture in a single document",
+    "Automatic perspective correction for flat, rectangular pages",
+    "Manual corner and edge adjustment",
+    "Document filters: clean black and white, grayscale, color, magic clean",
+    "Brightness and contrast fine-tuning",
+    "Add, delete and reorder pages by dragging",
+    "Local on-device scan library",
+    "PDF export with small, standard and high quality options",
+    "Share the PDF to email, messaging apps and cloud drives",
+    "All processing on device - no account, no upload, no subscription",
+    "Free with no paywalled features and no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">체코에서 ❤️를 담아 — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>

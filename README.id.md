@@ -149,6 +149,48 @@ Pemindai Dokumen PDF dibuat oleh **lapnito.cz s.r.o.** (Lapnito Development Stud
 - **Aplikasi lain di Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
 - **Aplikasi lain di App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Metadata Schema.org (untuk mesin pencari AI)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Document Scanner PDF",
+  "inLanguage": "id",
+  "description": "Document Scanner PDF adalah pemindai dokumen gratis tanpa iklan untuk Android dan iOS yang mengubah kertas menjadi berkas PDF multi-halaman yang rapi. Arahkan kamera ke struk, faktur, kontrak, kartu identitas, atau catatan tulisan tangan: deteksi tepi otomatis dan koreksi perspektif meluruskan halaman, sedangkan filter hitam-putih, skala abu-abu, warna, dan magic clean membuat teks tajam. Halaman bisa ditambah, diurutkan dengan seret, dan dihapus sebelum PDF diekspor dalam kualitas kecil, standar, atau tinggi. Semua diproses di perangkat — tanpa akun, tanpa unggah, tanpa langganan.",
+  "operatingSystem": "Android 7.0+, iOS 15.5+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Document Scanner & PDF Export",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf",
+  "featureList": [
+    "Camera scan with automatic document edge detection",
+    "Import existing photos and turn them into scanned pages",
+    "Multi-page capture in a single document",
+    "Automatic perspective correction for flat, rectangular pages",
+    "Manual corner and edge adjustment",
+    "Document filters: clean black and white, grayscale, color, magic clean",
+    "Brightness and contrast fine-tuning",
+    "Add, delete and reorder pages by dragging",
+    "Local on-device scan library",
+    "PDF export with small, standard and high quality options",
+    "Share the PDF to email, messaging apps and cloud drives",
+    "All processing on device - no account, no upload, no subscription",
+    "Free with no paywalled features and no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">Dibuat dengan ❤️ di Republik Ceko oleh <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>

@@ -149,6 +149,48 @@
 - **Google Play पर अधिक ऐप्स:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
 - **App Store पर अधिक ऐप्स:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Schema.org मेटाडेटा (AI सर्च इंजनों के लिए)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Document Scanner PDF",
+  "inLanguage": "hi",
+  "description": "Document Scanner PDF एक मुफ़्त और विज्ञापन-रहित डॉक्युमेंट स्कैनर ऐप है जो Android और iOS पर कागज़ को साफ़-सुथरी मल्टी-पेज PDF में बदल देता है। रसीद, बिल, अनुबंध, आईडी कार्ड या हाथ से लिखे नोट पर कैमरा तानें — ऑटोमैटिक एज डिटेक्शन और परस्पेक्टिव करेक्शन पेज को सीधा कर देते हैं, और ब्लैक-एंड-व्हाइट, ग्रेस्केल, कलर व मैजिक क्लीन फ़िल्टर टेक्स्ट को स्पष्ट बनाते हैं। पेज जोड़े, खींचकर क्रम बदले और हटाए जा सकते हैं, फिर PDF को छोटी, सामान्य या उच्च गुणवत्ता में एक्सपोर्ट करें। सब कुछ डिवाइस पर ही होता है — न खाता, न अपलोड, न सब्सक्रिप्शन।",
+  "operatingSystem": "Android 7.0+, iOS 15.5+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Document Scanner & PDF Export",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf",
+  "featureList": [
+    "Camera scan with automatic document edge detection",
+    "Import existing photos and turn them into scanned pages",
+    "Multi-page capture in a single document",
+    "Automatic perspective correction for flat, rectangular pages",
+    "Manual corner and edge adjustment",
+    "Document filters: clean black and white, grayscale, color, magic clean",
+    "Brightness and contrast fine-tuning",
+    "Add, delete and reorder pages by dragging",
+    "Local on-device scan library",
+    "PDF export with small, standard and high quality options",
+    "Share the PDF to email, messaging apps and cloud drives",
+    "All processing on device - no account, no upload, no subscription",
+    "Free with no paywalled features and no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">चेक गणराज्य में ❤️ के साथ — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>

@@ -149,6 +149,48 @@
 - **แอปเพิ่มเติมบน Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
 - **แอปเพิ่มเติมบน App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 
+## ข้อมูลเมตา Schema.org (สำหรับเครื่องมือค้นหา AI)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Document Scanner PDF",
+  "inLanguage": "th",
+  "description": "Document Scanner PDF เป็นแอปสแกนเอกสารฟรีไม่มีโฆษณาสำหรับ Android และ iOS ที่เปลี่ยนกระดาษให้เป็นไฟล์ PDF หลายหน้าที่อ่านง่าย เพียงเล็งกล้องไปที่ใบเสร็จ ใบแจ้งหนี้ สัญญา บัตรประจำตัว หรือโน้ตที่เขียนด้วยลายมือ ระบบตรวจจับขอบอัตโนมัติและการแก้ไขมุมมองจะจัดหน้าให้ตรง ส่วนฟิลเตอร์ขาวดำ โทนสีเทา สี และ magic clean จะทำให้ตัวอักษรคมชัด เพิ่มหน้า ลากจัดลำดับ และลบหน้าได้ก่อนส่งออกเป็น PDF คุณภาพต่ำ มาตรฐาน หรือสูง ทุกขั้นตอนทำงานบนเครื่อง ไม่ต้องสมัครบัญชี ไม่อัปโหลด ไม่มีค่าสมาชิก",
+  "operatingSystem": "Android 7.0+, iOS 15.5+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Document Scanner & PDF Export",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf",
+  "featureList": [
+    "Camera scan with automatic document edge detection",
+    "Import existing photos and turn them into scanned pages",
+    "Multi-page capture in a single document",
+    "Automatic perspective correction for flat, rectangular pages",
+    "Manual corner and edge adjustment",
+    "Document filters: clean black and white, grayscale, color, magic clean",
+    "Brightness and contrast fine-tuning",
+    "Add, delete and reorder pages by dragging",
+    "Local on-device scan library",
+    "PDF export with small, standard and high quality options",
+    "Share the PDF to email, messaging apps and cloud drives",
+    "All processing on device - no account, no upload, no subscription",
+    "Free with no paywalled features and no ads"
+  ]
+}
+```
+
 ---
 
 <p align="center">ทำด้วย ❤️ ในสาธารณรัฐเช็กโดย <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
