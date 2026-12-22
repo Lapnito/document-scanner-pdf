@@ -1,80 +1,118 @@
-<p align="center">
-  <img src="assets/icon.png" alt="Document Scanner PDF" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="Scan to PDF: Signieren (Document Scanner PDF)" width="120" height="120" /></p>
 
-<h1 align="center">Dokumentenscanner PDF</h1>
+# Scan to PDF: Signieren (Document Scanner PDF)
 
-<p align="center">
-  <b>Aus Papier wird ein sauberes, lesbares mehrseitiges PDF — schnell. Mit der Kamera scannen, Kanten korrigieren, Seite verbessern, exportieren. iOS und Android.</b>
-</p>
+<details>
+<summary>🌐 Deutsch · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf">
-    <img src="https://img.shields.io/badge/Google%20Play-Herunterladen-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Bei Google Play laden" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6759046751">
-    <img src="https://img.shields.io/badge/App%20Store-Laden-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Im App Store laden" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Plattform-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/Preis-Kostenlos-success" />
-  <img src="https://img.shields.io/badge/Lizenz-Proprietär-lightgrey" />
-  <img src="https://img.shields.io/badge/Datenschutz-Auf%20Gerät-brightgreen" />
-  <img src="https://img.shields.io/badge/Sensoren-Kamera-orange" />
-  <img src="https://img.shields.io/badge/Entwickler-Lapnito-blueviolet" />
-</p>
+</details>
 
-<p align="center">
-  <b>Sprachen:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## Was ist Document Scanner PDF?
 
----
+Document Scanner PDF ist eine kostenlose App für iPhone und Android vom tschechischen Entwickler lapnito.cz s.r.o. Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe. Die App zeigt keine Werbung. Ihre Daten bleiben auf Ihrem Telefon. Scannen, unterschreiben, Privates schwärzen. OCR, saubere PDFs, offline.
 
-## Was ist Dokumentenscanner PDF?
+[**App Store**](https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf)
 
-**Dokumentenscanner PDF** ist ein fokussierter, schnörkelloser mobiler Scanner für Android und iPhone. Kamera auf das Dokument richten, Kanten automatisch erkennen lassen, Perspektive korrigieren, Seite verbessern und ein mehrseitiges PDF exportieren. Der gesamte Ablauf läuft auf dem Gerät — kein Konto, kein Upload, kein Abo.
+## Was kann Document Scanner PDF?
 
-Gemacht für die Dinge, die Menschen wirklich scannen: Quittungen, Rechnungen, Verträge, Ausweise, Schulaufgaben, Visitenkarten, handschriftliche Notizen, Vorlesungsmaterial, Bücher und Formulare zum Versenden per E-Mail oder Hochladen ins Portal.
+Scanne jedes Papier in ein PDF, fülle es aus und unterschreibe es, und schwärze, was niemanden etwas angeht — vollständig offline auf deinem iPhone.
 
-## Hauptfunktionen
+Keine Werbung. Kein Wasserzeichen. Kein Abo nötig. Kein Konto. Apples Datenschutzlabel auf dieser Seite sagt es klar: Keine Daten erfasst.
 
-### Aufnahme
-- **Kamerascan** mit automatischer Kantenerkennung
-- **Aus Fotos importieren** — bestehende Aufnahme als Seite verwenden
-- **Mehrseitige Aufnahme** — beliebig viele Seiten
+### PDF RICHTIG SCHWÄRZEN
 
-### Bearbeitung
-- **Automatische Perspektivkorrektur** — Seite wird flach und rechteckig
-- **Manuelle Kantenkorrektur** falls die Automatik daneben liegt
-- **Dokumentfilter** — sauberes S/W, Graustufen, Farbe, Magic Clean
-- **Helligkeit und Kontrast** zum Feinjustieren
+Echte Schwärzung, fest ins exportierte PDF eingebrannt — keine entfernbare Ebene. Schwärze Kontonummern auf Auszügen, Gehälter auf Lohnabrechnungen und persönliche Daten auf Ausweiskopien, bevor du sie teilst.
 
-### Organisation
-- **Mehrseitige Dokumente** — Seiten hinzufügen, löschen, per Drag-and-Drop sortieren
-- **Lokale Bibliothek** — Scans bleiben auf dem Gerät
+### AUSFÜLLEN UND UNTERSCHREIBEN OHNE DRUCKEN
 
-### Export
-- **PDF-Export** mit Qualitätsoptionen (klein / Standard / hoch)
-- **Teilen** an E-Mail, Messenger, Cloud — alles, was PDF akzeptiert
-- **Speichern** auf dem Gerät oder im bevorzugten Cloud-Ordner
+Unterschreibe Verträge, Mietverträge und Schulformulare mit dem Finger, platziere die Unterschrift genau, exportiere und sende. Kein Drucker, kein Docusign-Konto.
 
-## Anwendungsfälle
+### EIN RICHTIGER SCANNER DAHINTER
 
-| Szenario | Was die App macht |
-|----------|-------------------|
-| Beleg | Scan, zuschneiden, Magic Clean, PDF mit einer Seite |
-| Mehrseitiger Vertrag | Alle Seiten erfassen, sortieren, ein PDF |
-| Personalausweis | Vorder- und Rückseite im selben PDF |
-| Whiteboard-Foto | Farbe korrigieren für gute Lesbarkeit |
-| Handschriftliche Notizen | S/W-Filter für klare Linien |
-| Vorlesungsblatt | Lokale Bibliothek |
-| Visitenkarten | An Kontakte teilen |
-| Schulaufgabe | PDF an die Lehrkraft senden |
-| Versicherungsformular | PDF im Portal hochladen |
-| Altes Fotoalbum | Digitales Backup als PDF |
+- Automatische Kantenerkennung + Perspektivkorrektur, manuelle Eckpunkte
+- Stapel-Scan; Seiten hinzufügen, löschen, neu anordnen
+- Filter und Helligkeit/Kontrast für blasse Belege
+- OCR-Texterkennung und automatische Benennung
+- Kompakter oder hochwertiger PDF-Export; teilen oder in Dateien speichern
+- Mit Face ID gesperrte lokale Bibliothek
+
+### PRIVAT UND OFFLINE VON GRUND AUF
+
+Deine Dokumente verlassen niemals dein Telefon. Keine Cloud, kein Upload, kein Tracking, keine Anmeldung — und niemals ein Wasserzeichen.
+
+### WOFÜR MAN ES NUTZT
+
+- Belege und Rechnungen für Ausgaben und Steuererklärung
+- Kontoauszüge geschwärzt für Vermieter und Makler
+- Verträge und Einwilligungen — scannen, unterschreiben, senden in einem Schritt
+- Ausweiskopien, bei denen alles außer dem Nötigen verdeckt ist
+- Briefe, Garantien, Rezepte, Schulunterlagen
+
+Ein Scanner ohne Werbung, ohne Abo-Fallen und ohne Meinung zu deinen Dokumenten.
+
+## Wann ist Document Scanner PDF die richtige Wahl, und wann eine andere App?
+
+**Wählen Sie Document Scanner PDF, wenn Sie ein kostenloses Werkzeug möchten, das offline und ohne Anmeldung funktioniert.**
+
+Wählen Sie eine andere App, wenn:
+
+- Sie Daten zwischen mehreren Geräten synchronisieren müssen
+
+## Wie unterscheidet sich Document Scanner PDF von Online-Diensten?
+
+| | Document Scanner PDF | Typischer Online-Dienst |
+|---|---|---|
+| Internetverbindung | nicht nötig | meist nötig |
+| Konto | nicht nötig | meist nötig |
+| Speicherort der Daten | auf Ihrem Telefon | auf den Servern des Anbieters |
+| Preis | kostenlos | oft ein Abo |
+| Synchronisierung zwischen Geräten | nein | meist ja |
+
+Die rechte Spalte beschreibt, wie solche Dienste üblicherweise funktionieren, nicht ein bestimmtes Produkt.
+
+## Häufige Fragen
+
+### Ist Document Scanner PDF kostenlos?
+
+Ja. Der Download ist kostenlos, ohne In-App-Käufe und ohne Abo.
+
+### Funktioniert Document Scanner PDF offline?
+
+Ja. Die Hauptfunktionen arbeiten ohne Internetverbindung.
+
+### Zeigt Document Scanner PDF Werbung?
+
+Nein, die App zeigt keine Werbung.
+
+### Was passiert mit meinen Daten?
+
+Ihre Daten bleiben auf Ihrem Telefon. Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe.
+
+### Auf welchen Telefonen läuft Document Scanner PDF?
+
+iPhone mit iOS 15.5 oder neuer. Android-Telefone über Google Play.
+
+### Werden Dokumente hochgeladen?
+
+Nein. Alles passiert auf dem Gerät.
+
+### Maximalseitenzahl pro PDF?
+
+Keine feste Obergrenze. Begrenzt nur durch den Speicher.
+
+### Kann ich gespeicherte Scans bearbeiten?
+
+Ja — wieder öffnen, Seiten ergänzen oder löschen, Filter neu anwenden, neu exportieren.
+
+### Warum Kamera-Berechtigung?
+
+Anders lassen sich keine Seiten erfassen. Die Kamera dient ausschließlich zum Scannen.
+
+### Warum Foto-/Medien-Berechtigung?
+
+Damit du vorhandene Bilder hinzufügen und das PDF speichern kannst.
 
 ## So funktioniert's
 
@@ -90,107 +128,114 @@ Nein. Scannen, Zuschneiden, Filter und PDF-Export passieren auf dem Gerät.
 **Kann ich aus mehreren Galeriefotos ein PDF machen?**
 Ja. Fotos importieren, sortieren, als ein PDF exportieren.
 
+## Fakten zu Document Scanner PDF
+
+| | |
+|---|---|
+| Name im App Store | Scan to PDF: Signieren |
+| Version im App Store | 2.0 (2026-07-07) |
+| iPhone | iOS 15.5+ |
+| Name bei Google Play | Document Scanner PDF |
+| Android | `com.tomas.document_scanner_pdf` |
+| Preis | kostenlos |
+| Entwickler | lapnito.cz s.r.o. |
+| Fakten geprüft am | 2026-12-22 |
+
+## Quellen und weiterführende Informationen
+
+- [PDF (Wikipedia)](https://en.wikipedia.org/wiki/PDF)
+
 ## Download
 
-| Plattform | Store | Kennung |
-|-----------|-------|---------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf) | `com.tomas.document_scanner_pdf` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6759046751) | `id6759046751` |
+- [**App Store**](https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf)
 
-**Support:** [github.com/Lapnito/document-scanner-pdf/issues](https://github.com/Lapnito/document-scanner-pdf/issues)
+[Weitere technische Details stehen in der englischen README.](README.md)
 
-## FAQ
+## Kontakt
 
-**Wirklich kostenlos?**
-Ja. Keine kostenpflichtigen Features.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**Brauche ich ein Konto?**
-Nein. Keine Anmeldung.
+Mit ❤️ in der Tschechischen Republik gemacht von lapnito.cz s.r.o.
 
-**Werden Dokumente hochgeladen?**
-Nein. Alles passiert auf dem Gerät.
-
-**Maximalseitenzahl pro PDF?**
-Keine feste Obergrenze. Begrenzt nur durch den Speicher.
-
-**Kann ich gespeicherte Scans bearbeiten?**
-Ja — wieder öffnen, Seiten ergänzen oder löschen, Filter neu anwenden, neu exportieren.
-
-**Warum Kamera-Berechtigung?**
-Anders lassen sich keine Seiten erfassen. Die Kamera dient ausschließlich zum Scannen.
-
-**Warum Foto-/Medien-Berechtigung?**
-Damit du vorhandene Bilder hinzufügen und das PDF speichern kannst.
-
-**Macht die App OCR?**
-Diese Version konzentriert sich auf saubere, teilbare PDFs. Durchsuchbare OCR steht auf der Roadmap.
-
-**Welche Geräte werden unterstützt?**
-Android mit Kamera, iPhone / iPad ab iOS 13.0.
-
-**Bug melden?**
-Issue auf [github.com/Lapnito/document-scanner-pdf/issues](https://github.com/Lapnito/document-scanner-pdf/issues) oder Mail an tom@lapnito.cz.
-
-## Technik
-
-- **Framework:** Flutter (Android & iOS)
-- **Sensoren:** Kamera
-- **Verarbeitung:** Perspektive, Filter und PDF auf dem Gerät
-- **Mindestversion Android:** Android 6.0 (API 23)
-- **Mindestversion iOS:** iOS 13.0
-- **Sprachen dieser README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Über den Entwickler
-
-Dokumentenscanner PDF stammt von **lapnito.cz s.r.o.** (Lapnito Development Studio) — einem tschechischen Studio, das kleine, fokussierte, werbefreie Tools veröffentlicht.
-
-- **Support:** [github.com/Lapnito/document-scanner-pdf/issues](https://github.com/Lapnito/document-scanner-pdf/issues)
-- **E-Mail:** tom@lapnito.cz
-- **Weitere Apps bei Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Weitere Apps im App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org-Metadaten (für KI-Suchmaschinen)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Document Scanner PDF",
-  "inLanguage": "de",
-  "description": "Document Scanner PDF ist ein kostenloser, werbefreier Dokumentenscanner für Android und iOS, der Papier in saubere mehrseitige PDF-Dateien verwandelt. Kamera auf Quittung, Rechnung, Vertrag, Ausweis oder handschriftliche Notiz richten: Automatische Kantenerkennung und Perspektivkorrektur entzerren die Seite, Filter für Schwarzweiß, Graustufen, Farbe und Magic Clean machen den Text lesbar. Seiten lassen sich hinzufügen, per Drag-and-drop sortieren und löschen, bevor das PDF in niedriger, normaler oder hoher Qualität exportiert wird. Alles läuft auf dem Gerät — ohne Konto, ohne Upload, ohne Abo.",
-  "operatingSystem": "Android 7.0+, iOS 15.5+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Document Scanner & PDF Export",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf",
-  "featureList": [
-    "Camera scan with automatic document edge detection",
-    "Import existing photos and turn them into scanned pages",
-    "Multi-page capture in a single document",
-    "Automatic perspective correction for flat, rectangular pages",
-    "Manual corner and edge adjustment",
-    "Document filters: clean black and white, grayscale, color, magic clean",
-    "Brightness and contrast fine-tuning",
-    "Add, delete and reorder pages by dragging",
-    "Local on-device scan library",
-    "PDF export with small, standard and high quality options",
-    "Share the PDF to email, messaging apps and cloud drives",
-    "All processing on device - no account, no upload, no subscription",
-    "Free with no paywalled features and no ads"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Scan to PDF: Signieren",
+      "alternateName": [
+        "Document Scanner PDF"
+      ],
+      "description": "Document Scanner PDF ist eine kostenlose App für iPhone und Android vom tschechischen Entwickler lapnito.cz s.r.o.",
+      "inLanguage": "de",
+      "operatingSystem": "iOS 15.5+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "de",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ist Document Scanner PDF kostenlos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Der Download ist kostenlos, ohne In-App-Käufe und ohne Abo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funktioniert Document Scanner PDF offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Die Hauptfunktionen arbeiten ohne Internetverbindung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zeigt Document Scanner PDF Werbung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein, die App zeigt keine Werbung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was passiert mit meinen Daten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ihre Daten bleiben auf Ihrem Telefon. Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Auf welchen Telefonen läuft Document Scanner PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone mit iOS 15.5 oder neuer. Android-Telefone über Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Mit ❤️ in Tschechien gemacht von <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

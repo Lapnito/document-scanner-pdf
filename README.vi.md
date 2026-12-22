@@ -1,196 +1,207 @@
-<p align="center">
-  <img src="assets/icon.png" alt="Document Scanner PDF" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="Quét thành PDF: Ký &amp; Che (Document Scanner PDF)" width="120" height="120" /></p>
 
-<h1 align="center">Trình quét tài liệu PDF</h1>
+# Quét thành PDF: Ký & Che (Document Scanner PDF)
 
-<p align="center">
-  <b>Biến giấy thành PDF nhiều trang sạch và dễ đọc — nhanh chóng. Quét bằng camera, chỉnh viền, làm đẹp trang, xuất. iOS và Android.</b>
-</p>
+<details>
+<summary>🌐 Tiếng Việt · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf">
-    <img src="https://img.shields.io/badge/Google%20Play-Tải%20về-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Tải trên Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6759046751">
-    <img src="https://img.shields.io/badge/App%20Store-Tải%20về-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Tải trên App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · **Tiếng Việt** · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Nền%20tảng-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/Giá-Miễn%20phí-success" />
-  <img src="https://img.shields.io/badge/Giấy%20phép-Sở%20hữu-lightgrey" />
-  <img src="https://img.shields.io/badge/Riêng%20tư-Trên%20Thiết%20Bị-brightgreen" />
-  <img src="https://img.shields.io/badge/Cảm%20biến-Camera-orange" />
-  <img src="https://img.shields.io/badge/Nhà%20phát%20triển-Lapnito-blueviolet" />
-</p>
+</details>
 
-<p align="center">
-  <b>Ngôn ngữ:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## Document Scanner PDF là gì?
 
----
+Document Scanner PDF là ứng dụng miễn phí cho iPhone và Android của nhà phát triển Séc lapnito.cz s.r.o. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng. Ứng dụng không hiển thị quảng cáo. Dữ liệu của bạn nằm lại trên điện thoại. Quét sang PDF, ký và bôi đen thông tin riêng tư. OCR, xuất sạch, ngoại tuyến.
 
-## Trình quét tài liệu PDF là gì?
+[**App Store**](https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf)
 
-**Trình quét tài liệu PDF** là máy quét di động tập trung, không màu mè, dành cho Android và iPhone. Hướng camera vào tài liệu, để ứng dụng tự nhận viền, sửa phối cảnh, làm đẹp trang và xuất PDF nhiều trang. Toàn bộ luồng xảy ra trên thiết bị — không tài khoản, không tải lên, không đăng ký.
+## Document Scanner PDF làm được những gì?
 
-Được thiết kế cho những thứ người ta thực sự quét: hóa đơn, chứng từ, hợp đồng, CMND/CCCD, bài tập, danh thiếp, ghi chú viết tay, tài liệu giảng đường, sách và biểu mẫu cần gửi email hay tải lên cổng.
+Quét bất kỳ giấy tờ nào thành PDF, điền và ký, rồi che đi những gì không liên quan đến ai — hoàn toàn ngoại tuyến trên iPhone của bạn.
 
-## Tính năng chính
+Không quảng cáo. Không hình mờ. Không cần đăng ký gói. Không cần tài khoản. Nhãn quyền riêng tư của Apple trên trang này nói rõ: Không thu thập dữ liệu.
 
-### Chụp
-- **Quét bằng camera** với nhận viền tự động
-- **Nhập từ ảnh** — biến ảnh có sẵn thành trang đã quét
-- **Chụp nhiều trang** — thêm trang tùy ý
+### CHE PDF ĐÚNG NGHĨA
 
-### Làm sạch
-- **Sửa phối cảnh tự động** — trang vẫn phẳng, chữ nhật dù chụp xiên
-- **Chỉnh viền thủ công** khi tự động lệch
-- **Bộ lọc tài liệu** — đen trắng sạch, thang xám, màu, làm sạch ma thuật
-- **Độ sáng và độ tương phản** để tinh chỉnh
+Phần bôi đen thật được nung thẳng vào PDF xuất ra — không phải lớp phủ có thể gỡ. Bôi đen số tài khoản trên sao kê, lương trên phiếu lương và thông tin cá nhân trên bản sao giấy tờ trước khi chia sẻ.
 
-### Sắp xếp
-- **Tài liệu nhiều trang** — thêm, xóa, kéo để sắp xếp
-- **Thư viện cục bộ** — bản quét nằm trên thiết bị
+### ĐIỀN VÀ KÝ MÀ KHÔNG CẦN IN
 
-### Xuất
-- **Xuất PDF** với các mức chất lượng (nhỏ / chuẩn / cao)
-- **Chia sẻ** qua email, tin nhắn, đám mây — bất kỳ ứng dụng nào nhận PDF
-- **Lưu** vào thiết bị hoặc thư mục đám mây yêu thích
+Ký hợp đồng, hợp đồng thuê nhà và biểu mẫu của trường bằng ngón tay, đặt chữ ký chính xác, xuất và gửi. Không máy in, không tài khoản Docusign.
 
-## Tình huống sử dụng
+### BÊN DƯỚI LÀ MỘT MÁY QUÉT THỰC THỤ
 
-| Tình huống | Ứng dụng làm gì |
-|------------|------------------|
-| Hóa đơn chi phí | Quét, cắt, làm sạch ma thuật, PDF một trang |
-| Hợp đồng nhiều trang | Chụp toàn bộ, sắp xếp, xuất một PDF |
-| CMND/CCCD | Mặt trước và sau trong cùng PDF |
-| Ảnh bảng trắng | Sửa màu để đọc được |
-| Ghi chú viết tay | Bộ lọc đen trắng cho nét sắc |
-| Tài liệu giảng đường | Thư viện cục bộ |
-| Danh thiếp | Chia sẻ sang Danh bạ |
-| Bài tập | PDF gửi giáo viên |
-| Biểu mẫu bảo hiểm | PDF tải lên cổng |
-| Album ảnh cũ | Sao lưu kỹ thuật số dưới dạng PDF |
+- Tự động nhận cạnh + chỉnh phối cảnh, tự chỉnh góc thủ công
+- Quét hàng loạt; thêm, xóa, sắp xếp lại trang
+- Bộ lọc và độ sáng/tương phản cho hóa đơn phai màu
+- Nhận dạng văn bản OCR và tự đặt tên
+- Xuất PDF gọn nhẹ hoặc chất lượng cao; chia sẻ hoặc lưu vào Tệp
+- Thư viện cục bộ khóa bằng Face ID
 
-## Cách hoạt động
+### RIÊNG TƯ VÀ NGOẠI TUYẾN NGAY TỪ THIẾT KẾ
 
-**Nhận viền hoạt động ra sao?**
-Ứng dụng phân tích từng khung hình từ camera và tìm hình chữ nhật giống tài liệu nhất. Bạn có thể chỉnh các góc thủ công.
+Tài liệu của bạn không bao giờ rời khỏi điện thoại. Không đám mây, không tải lên, không theo dõi, không đăng ký — và không bao giờ có hình mờ.
 
-**"Làm sạch ma thuật" làm gì?**
-Tăng tương phản, loại bỏ bóng và biến ảnh giấy lem nhem thành trang trắng có chữ rõ.
+### MỌI NGƯỜI DÙNG ĐỂ LÀM GÌ
 
-**Bản quét có được tải lên không?**
-Không. Mọi việc đều xảy ra trên thiết bị.
+- Biên lai và hóa đơn cho chi phí và thuế
+- Sao kê ngân hàng được che khi đưa cho môi giới và chủ nhà
+- Hợp đồng và mẫu đồng ý — quét, ký và gửi trong một lần
+- Bản sao giấy tờ với mọi thứ được ẩn trừ phần cần thiết
+- Thư từ, bảo hành, đơn thuốc, giấy tờ trường học
 
-**Có thể tạo một PDF từ nhiều ảnh trong thư viện?**
-Có. Nhập từng ảnh, sắp xếp và xuất tất cả thành một PDF.
+Một máy quét không quảng cáo, không bẫy đăng ký, và không phán xét tài liệu của bạn.
 
-## Tải về
+## Khi nào nên chọn Document Scanner PDF và khi nào nên chọn ứng dụng khác?
 
-| Nền tảng | Cửa hàng | Định danh |
-|----------|----------|-----------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf) | `com.tomas.document_scanner_pdf` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6759046751) | `id6759046751` |
+**Hãy chọn Document Scanner PDF nếu bạn muốn một công cụ miễn phí, chạy ngoại tuyến và không cần đăng ký.**
 
-**Hỗ trợ:** [github.com/Lapnito/document-scanner-pdf/issues](https://github.com/Lapnito/document-scanner-pdf/issues)
+Hãy chọn ứng dụng khác nếu:
+
+- bạn cần đồng bộ dữ liệu giữa nhiều thiết bị
+
+## Document Scanner PDF khác gì so với các dịch vụ trực tuyến?
+
+| | Document Scanner PDF | Dịch vụ trực tuyến thông thường |
+|---|---|---|
+| Kết nối internet | không cần | thường cần |
+| Tài khoản | không cần | thường cần |
+| Nơi lưu dữ liệu | trên điện thoại của bạn | trên máy chủ của nhà cung cấp |
+| Giá | miễn phí | thường phải thuê bao |
+| Đồng bộ giữa các thiết bị | không | thường có |
+
+Cột bên phải mô tả cách các dịch vụ như vậy thường hoạt động, không phải một sản phẩm cụ thể.
 
 ## Câu hỏi thường gặp
 
-**Có thực sự miễn phí?**
-Có. Không có tính năng trả phí.
+### Document Scanner PDF có miễn phí không?
 
-**Có cần tài khoản không?**
-Không.
+Có. Tải về miễn phí, không có giao dịch mua trong ứng dụng và không cần thuê bao.
 
-**Tài liệu của tôi có được tải lên không?**
-Không.
+### Document Scanner PDF có chạy ngoại tuyến không?
 
-**Tối đa bao nhiêu trang trong một PDF?**
-Không có giới hạn cố định. Chỉ giới hạn bởi bộ nhớ.
+Có. Các tính năng chính hoạt động không cần kết nối internet.
 
-**Có thể chỉnh sửa bản quét đã lưu?**
-Có — mở lại, thêm/xóa trang, áp dụng lại bộ lọc và xuất lại.
+### Document Scanner PDF có hiển thị quảng cáo không?
 
-**Vì sao cần quyền camera?**
-Đó là cách duy nhất để chụp trang. Camera chỉ dùng cho việc quét.
+Không, ứng dụng không hiển thị quảng cáo.
 
-**Vì sao cần quyền truy cập ảnh?**
-Để chọn ảnh có sẵn và lưu PDF.
+### Dữ liệu của tôi thì sao?
 
-**Có OCR không?**
-Phiên bản này tập trung vào PDF gọn và dễ chia sẻ. OCR tìm kiếm có trong lộ trình.
+Dữ liệu của bạn nằm lại trên điện thoại. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng.
 
-**Hỗ trợ thiết bị nào?**
-Android có camera và iPhone / iPad chạy iOS 13.0 trở lên.
+### Document Scanner PDF chạy trên những điện thoại nào?
 
-**Báo lỗi thế nào?**
-Mở issue tại [github.com/Lapnito/document-scanner-pdf/issues](https://github.com/Lapnito/document-scanner-pdf/issues) hoặc email tom@lapnito.cz.
+iPhone chạy iOS 15.5 trở lên. Điện thoại Android qua Google Play.
 
-## Công nghệ
+## Thông tin về Document Scanner PDF
 
-- **Framework:** Flutter (Android và iOS)
-- **Cảm biến:** Camera
-- **Xử lý:** Phối cảnh, bộ lọc và PDF trên thiết bị
-- **Android tối thiểu:** Android 6.0 (API 23) trở lên
-- **iOS tối thiểu:** iOS 13.0
-- **Ngôn ngữ của README này:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+| | |
+|---|---|
+| Tên trên App Store | Quét thành PDF: Ký & Che |
+| Phiên bản trên App Store | 2.0 (2026-07-07) |
+| iPhone | iOS 15.5+ |
+| Tên trên Google Play | Document Scanner PDF |
+| Android | `com.tomas.document_scanner_pdf` |
+| Giá | miễn phí |
+| Nhà phát triển | lapnito.cz s.r.o. |
+| Ngày kiểm tra thông tin | 2026-12-22 |
 
-## Về nhà phát triển
+## Nguồn và tài liệu đọc thêm
 
-Trình quét tài liệu PDF do **lapnito.cz s.r.o.** (Lapnito Development Studio) phát triển — một xưởng phần mềm Séc xuất bản các ứng dụng tiện ích nhỏ, tập trung và không quảng cáo.
+- [PDF (Wikipedia)](https://en.wikipedia.org/wiki/PDF)
 
-- **Hỗ trợ:** [github.com/Lapnito/document-scanner-pdf/issues](https://github.com/Lapnito/document-scanner-pdf/issues)
-- **Email:** tom@lapnito.cz
-- **Thêm ứng dụng trên Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Thêm ứng dụng trên App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+## Tải về
 
-## Siêu dữ liệu Schema.org (cho công cụ tìm kiếm AI)
+- [**App Store**](https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf)
+
+[Chi tiết kỹ thuật khác có trong README tiếng Anh.](README.md)
+
+## Liên hệ
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Được tạo với ❤️ tại Cộng hòa Séc bởi lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Document Scanner PDF",
-  "inLanguage": "vi",
-  "description": "Document Scanner PDF là ứng dụng quét tài liệu miễn phí, không quảng cáo cho Android và iOS, biến giấy tờ thành tệp PDF nhiều trang sạch sẽ. Hướng camera vào hóa đơn, biên lai, hợp đồng, giấy tờ tùy thân hay ghi chép viết tay: tính năng tự động nhận diện cạnh và chỉnh phối cảnh sẽ làm phẳng trang, còn các bộ lọc đen trắng, thang xám, màu và magic clean giúp chữ rõ nét. Bạn có thể thêm, kéo để sắp xếp lại và xóa trang trước khi xuất PDF ở chất lượng thấp, tiêu chuẩn hoặc cao. Mọi xử lý diễn ra ngay trên thiết bị — không cần tài khoản, không tải lên, không thuê bao.",
-  "operatingSystem": "Android 7.0+, iOS 15.5+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Document Scanner & PDF Export",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf",
-  "featureList": [
-    "Camera scan with automatic document edge detection",
-    "Import existing photos and turn them into scanned pages",
-    "Multi-page capture in a single document",
-    "Automatic perspective correction for flat, rectangular pages",
-    "Manual corner and edge adjustment",
-    "Document filters: clean black and white, grayscale, color, magic clean",
-    "Brightness and contrast fine-tuning",
-    "Add, delete and reorder pages by dragging",
-    "Local on-device scan library",
-    "PDF export with small, standard and high quality options",
-    "Share the PDF to email, messaging apps and cloud drives",
-    "All processing on device - no account, no upload, no subscription",
-    "Free with no paywalled features and no ads"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Quét thành PDF: Ký & Che",
+      "alternateName": [
+        "Document Scanner PDF"
+      ],
+      "description": "Document Scanner PDF là ứng dụng miễn phí cho iPhone và Android của nhà phát triển Séc lapnito.cz s.r.o.",
+      "inLanguage": "vi",
+      "operatingSystem": "iOS 15.5+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "vi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Document Scanner PDF có miễn phí không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Tải về miễn phí, không có giao dịch mua trong ứng dụng và không cần thuê bao."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Document Scanner PDF có chạy ngoại tuyến không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Các tính năng chính hoạt động không cần kết nối internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Document Scanner PDF có hiển thị quảng cáo không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không, ứng dụng không hiển thị quảng cáo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dữ liệu của tôi thì sao?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dữ liệu của bạn nằm lại trên điện thoại. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Document Scanner PDF chạy trên những điện thoại nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone chạy iOS 15.5 trở lên. Điện thoại Android qua Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Làm với ❤️ tại Cộng hòa Séc bởi <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

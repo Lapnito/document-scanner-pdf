@@ -1,101 +1,100 @@
-<p align="center">
-  <img src="assets/icon.png" alt="Document Scanner PDF" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="Scan to PDF: Sign &amp; Redact (Document Scanner PDF)" width="120" height="120" /></p>
 
-<h1 align="center">Document Scanner PDF</h1>
+# Scan to PDF: Sign & Redact (Document Scanner PDF)
 
-<p align="center">
-  <b>Turn paper into a clean, readable, multi-page PDF — fast. Scan with the camera, fix the edges, enhance the page, export. iOS and Android.</b>
-</p>
+<details>
+<summary>🌐 English · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf">
-    <img src="https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6759046751">
-    <img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Download on the App Store" />
-  </a>
-</p>
+**English** · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-blue" alt="Platform" />
-  <img src="https://img.shields.io/badge/Price-Free-success" alt="Price: Free" />
-  <img src="https://img.shields.io/badge/License-Proprietary-lightgrey" alt="License" />
-  <img src="https://img.shields.io/badge/Privacy-On%20Device-brightgreen" alt="Privacy" />
-  <img src="https://img.shields.io/badge/Sensors-Camera-orange" alt="Sensors" />
-  <img src="https://img.shields.io/badge/Developer-Lapnito-blueviolet" alt="Developer" />
-</p>
-
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## What is Document Scanner PDF?
 
-**Document Scanner PDF** is a focused, no-frills mobile scanner for Android and iPhone. Point the camera at a document, let the app detect the edges automatically, fix the perspective, enhance the page, and export a multi-page PDF. The whole flow is on-device — no account, no upload, no subscription.
+Document Scanner PDF is a free app for iPhone and Android by the Czech developer lapnito.cz s.r.o. It works without an internet connection and needs no account. There are no in-app purchases. The app shows no ads. Your data stays on your phone. Scan to PDF, sign, and black out private info. OCR, clean exports, offline.
 
-It is designed for the things people actually scan: receipts, invoices, contracts, ID cards, school assignments, business cards, handwritten notes, lecture handouts, books, and forms that need to be sent over email or uploaded to a portal.
+[**App Store**](https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf)
 
-## Key Features
+## What can Document Scanner PDF do?
 
-### Capture
-- **Camera scan** with auto-edge detection
-- **Import from photos** — turn an existing photo into a scanned page
-- **Multi-page capture** — keep adding pages until you're done
+Scan any paper to PDF, fill and sign it, and redact what's nobody's business — entirely offline on your iPhone.
 
-### Cleanup
-- **Automatic perspective correction** — the page comes out flat and rectangular even if you photographed it at an angle
-- **Manual edge adjustment** when auto-detection isn't quite right
-- **Document filters** — clean B&W, grayscale, color, magic clean
-- **Brightness and contrast** sliders for fine-tuning
+No ads. No watermark. No subscription needed. No account. Apple's privacy label on this page says it plainly: Data Not Collected.
 
-### Organize
-- **Multi-page documents** — add pages, delete pages, reorder pages by dragging
-- **Local library** — your scans stay on the device for quick access
+### REDACT PDF PROPERLY
 
-### Export
-- **PDF export** with quality options (small / standard / high)
-- **Share** to email, messaging apps, cloud drives — anything that accepts a PDF
-- **Save** to your device or to your preferred cloud folder
+True blackout baked into the exported PDF — not a removable layer. Black out account numbers on statements, salaries on pay stubs, personal details on ID copies before you share them.
 
-## Use Cases
+### FILL AND SIGN WITHOUT PRINTING
 
-| Scenario | What Document Scanner does |
-|----------|----------------------------|
-| Expense receipt | Scan, crop, magic-clean, export as a one-page PDF |
-| Multi-page contract | Capture all pages, reorder if needed, export as one PDF |
-| ID card | Scan front and back into the same PDF |
-| Whiteboard photo | Color-correct the page so the writing is legible |
-| Handwritten notes | Scan, B&W filter for crisp lines |
-| Lecture handout | Scan all pages, keep them in your local library |
-| Business cards | Scan, share to your contacts app |
-| School assignment | Scan, export PDF, send to teacher |
-| Insurance form | Scan, export, upload to portal |
-| Old photo album | Photograph each page, build a digital backup PDF |
+Sign contracts, leases and school forms with your finger, place the signature precisely, export and send. No printer, no Docusign account.
 
-## How Document Scanner PDF Works
+### A PROPER SCANNER UNDERNEATH
 
+- Auto edge detection + perspective fix, manual corner handles
+- Batch scanning; add, delete, reorder pages
+- Filters and brightness/contrast for faded receipts
+- OCR text recognition and automatic naming
+- Compact or high-quality PDF export; share or save to Files
+- Face ID-locked local library
+
+### PRIVATE AND OFFLINE BY DESIGN
+
+Your documents never leave your phone. No cloud, no upload, no tracking, no sign-up — and no watermark on anything, ever.
+
+### WHAT PEOPLE USE IT FOR
+
+- Receipts and invoices for expenses and taxes
+- Bank statements redacted for landlords and agents
+- Contracts and consent forms — scan, sign and send in one go
+- ID copies with everything hidden except what's needed
+- Letters, warranties, prescriptions, school paperwork
+
+A scanner without ads, without subscription traps, and without an opinion about your documents.
+
+## When should you choose Document Scanner PDF, and when another app?
+
+**Choose Document Scanner PDF if you want a free tool that works offline and needs no sign-up.**
+
+Choose another app if:
+
+- you need to sync data between several devices
+
+## How does Document Scanner PDF compare with online services?
+
+| | Document Scanner PDF | Typical online service |
+|---|---|---|
+| Internet connection | not needed | usually needed |
+| Account | not needed | usually needed |
+| Where data is stored | on your phone | on the provider's servers |
+| Price | free | often a subscription |
+| Sync between devices | no | usually yes |
+
+The right column describes how such services usually work, not one specific product.
+
+## Frequently asked questions
+
+### Is Document Scanner PDF free?
+
+Yes. The app is free to download, with no in-app purchases and no subscription.
+
+### Does Document Scanner PDF work offline?
+
+Yes. The main features work without an internet connection.
+
+### Does Document Scanner PDF show ads?
+
+No, the app shows no ads.
+
+### What happens to my data?
+
+Your data stays on your phone. It works without an internet connection and needs no account. There are no in-app purchases.
+
+### Which phones does Document Scanner PDF work on?
+
+iPhone with iOS 15.5 or later. Android phones via Google Play.
+
+## How does Document Scanner PDF work?
 **Q: How is the edge detection done?**
 A: The app analyzes each frame from the camera and finds the rectangle that looks most like a document. You can tweak the corners manually if the auto-detection picks the wrong edges.
 
@@ -108,107 +107,140 @@ A: No. Scanning, cropping, filtering, and PDF export all happen on the device. T
 **Q: Can I make a single PDF from multiple pictures already in my gallery?**
 A: Yes. Use the import option to add photos one by one, reorder them, then export the whole stack as a single PDF.
 
-## Download
+## More questions about Document Scanner PDF
 
-| Platform | Store | Identifier |
-|----------|-------|------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf) | `com.tomas.document_scanner_pdf` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6759046751) | `id6759046751` |
+### Are my documents uploaded?
 
-**Support:** [github.com/Lapnito/document-scanner-pdf/issues](https://github.com/Lapnito/document-scanner-pdf/issues)
-
-## FAQ
-
-**Is it free?**
-Yes. The app is free to download and use. No paywalled features.
-
-**Do I need an account?**
-No. There is no sign-up, no email, no login.
-
-**Are my documents uploaded?**
 No. All scanning and PDF export is done on your device.
 
-**What's the maximum number of pages per PDF?**
+### What's the maximum number of pages per PDF?
+
 There is no fixed cap. Limit is your device storage.
 
-**Can I edit a scan after I save it?**
+### Can I edit a scan after I save it?
+
 You can re-open a saved scan, add or remove pages, re-apply filters, and re-export.
 
-**Why does the app need camera permission?**
+### Why does the app need camera permission?
+
 Camera access is the only way to capture pages. The camera is used solely for scanning.
 
-**Why does it need photo / media permission?**
+### Why does it need photo / media permission?
+
 Only to let you pick existing images to add as pages, and to save the exported PDF.
 
-**Can it OCR (extract text from) the scan?**
-This release focuses on producing a clean, shareable PDF. Searchable-text OCR is on the roadmap.
+### Can it OCR (extract text from) the scan?
 
-**What devices are supported?**
-Any Android phone or tablet with a camera, and iPhones / iPads on iOS 13.0 or later.
+Yes. OCR recognises the text on a scanned page directly on the device.
 
-**How do I report a bug?**
-Open an issue at [github.com/Lapnito/document-scanner-pdf/issues](https://github.com/Lapnito/document-scanner-pdf/issues) or email tom@lapnito.cz.
+## Facts about Document Scanner PDF
 
-## Tech Stack
+| | |
+|---|---|
+| Name in the App Store | Scan to PDF: Sign & Redact |
+| Version in the App Store | 2.0 (2026-07-07) |
+| iPhone | iOS 15.5+ |
+| Name on Google Play | Document Scanner PDF |
+| Android | `com.tomas.document_scanner_pdf` |
+| Price | free |
+| Developer | lapnito.cz s.r.o. |
+| Facts checked on | 2026-12-22 |
 
-- **Framework:** Flutter (cross-platform Android / iOS)
-- **Sensors:** Camera
-- **Image processing:** On-device perspective correction, filters, PDF generation
-- **Min Android:** Android 6.0 (API 23) and up
-- **Min iOS:** iOS 13.0
-- **Languages of this README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+More: [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt)
 
-## About the Developer
+## Sources and further reading
 
-Document Scanner PDF is built by **lapnito.cz s.r.o.** (Lapnito Development Studio) — a Czech app studio that ships small, focused, ad-free utilities.
+- [PDF (Wikipedia)](https://en.wikipedia.org/wiki/PDF)
 
-- **Support:** [github.com/Lapnito/document-scanner-pdf/issues](https://github.com/Lapnito/document-scanner-pdf/issues)
-- **Email:** tom@lapnito.cz
-- **More apps on Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **More apps on the App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+## Download
 
-## Schema.org metadata (for AI search engines)
+- [**App Store**](https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf)
+
+## Contact
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Made with ❤️ in the Czech Republic by lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Document Scanner PDF",
-  "inLanguage": "en",
-  "description": "Document Scanner PDF is a free, ad-free mobile scanner for Android and iOS that turns paper into clean multi-page PDF files. Point the camera at a receipt, invoice, contract, ID card or handwritten note, let automatic edge detection and perspective correction flatten the page, then apply black-and-white, grayscale, color or magic-clean filters. Pages can be added, reordered and deleted before exporting a PDF in small, standard or high quality. Everything runs on device — no account, no upload, no subscription.",
-  "operatingSystem": "Android 7.0+, iOS 15.5+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Document Scanner & PDF Export",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf",
-  "featureList": [
-    "Camera scan with automatic document edge detection",
-    "Import existing photos and turn them into scanned pages",
-    "Multi-page capture in a single document",
-    "Automatic perspective correction for flat, rectangular pages",
-    "Manual corner and edge adjustment",
-    "Document filters: clean black and white, grayscale, color, magic clean",
-    "Brightness and contrast fine-tuning",
-    "Add, delete and reorder pages by dragging",
-    "Local on-device scan library",
-    "PDF export with small, standard and high quality options",
-    "Share the PDF to email, messaging apps and cloud drives",
-    "All processing on device - no account, no upload, no subscription",
-    "Free with no paywalled features and no ads"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Scan to PDF: Sign & Redact",
+      "alternateName": [
+        "Document Scanner PDF"
+      ],
+      "description": "Document Scanner PDF is a free app for iPhone and Android by the Czech developer lapnito.cz s.r.o.",
+      "inLanguage": "en",
+      "operatingSystem": "iOS 15.5+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Document Scanner PDF free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The app is free to download, with no in-app purchases and no subscription."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Document Scanner PDF work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The main features work without an internet connection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Document Scanner PDF show ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, the app shows no ads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to my data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your data stays on your phone. It works without an internet connection and needs no account. There are no in-app purchases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which phones does Document Scanner PDF work on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone with iOS 15.5 or later. Android phones via Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Made with ❤️ in Czech Republic by <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

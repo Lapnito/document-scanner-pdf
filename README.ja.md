@@ -1,80 +1,118 @@
-<p align="center">
-  <img src="assets/icon.png" alt="Document Scanner PDF" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="書類スキャナー：PDF・署名・黒塗り (Document Scanner PDF)" width="120" height="120" /></p>
 
-<h1 align="center">ドキュメントスキャナー PDF</h1>
+# 書類スキャナー：PDF・署名・黒塗り (Document Scanner PDF)
 
-<p align="center">
-  <b>紙を、きれいで読みやすい複数ページの PDF に — 速く。カメラでスキャン、エッジを直し、ページを整え、書き出す。iOS と Android。</b>
-</p>
+<details>
+<summary>🌐 日本語 · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf">
-    <img src="https://img.shields.io/badge/Google%20Play-ダウンロード-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play で手に入れよう" />
-  </a>
-  <a href="https://apps.apple.com/us/app/id6759046751">
-    <img src="https://img.shields.io/badge/App%20Store-ダウンロード-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store でダウンロード" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · **日本語** · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/プラットフォーム-Android%20%7C%20iOS-blue" />
-  <img src="https://img.shields.io/badge/価格-無料-success" />
-  <img src="https://img.shields.io/badge/ライセンス-プロプライエタリ-lightgrey" />
-  <img src="https://img.shields.io/badge/プライバシー-端末内処理-brightgreen" />
-  <img src="https://img.shields.io/badge/センサー-カメラ-orange" />
-  <img src="https://img.shields.io/badge/開発者-Lapnito-blueviolet" />
-</p>
+</details>
 
-<p align="center">
-  <b>言語：</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## Document Scanner PDF とは？
 
----
+Document Scanner PDF は、チェコの開発元 lapnito.cz s.r.o. による iPhone と Android 向けの無料アプリです。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。広告は表示されません。データはお使いのスマートフォンに残ります。PDFにスキャン、署名、非公開情報を黒塗り。OCR、クリーンな書き出し、オフライン。
 
-## ドキュメントスキャナー PDF とは？
+[**App Store**](https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf)
 
-**ドキュメントスキャナー PDF** は Android と iPhone のための、余計なものを省いた集中型のモバイルスキャナーです。書類にカメラを向け、エッジを自動検出させ、パースを補正、ページを整え、複数ページの PDF として書き出します。すべての処理は端末内で完結 — アカウント不要、アップロードなし、サブスクなし。
+## Document Scanner PDF でできることは？
 
-実際に人がスキャンする物のために設計：レシート、請求書、契約書、身分証、宿題、名刺、手書きノート、配布資料、本、メールで送ったりポータルに上げたりするフォーム。
+紙の書類をPDFにスキャンし、記入して署名し、他人に関係ないところは黒塗りする — すべてiPhone上でオフライン完結。
 
-## 主な機能
+広告なし。ウォーターマークなし。サブスク不要。アカウント不要。このページのAppleプライバシーラベルにも明記：データは収集されません。
 
-### 取り込み
-- **カメラスキャン** とエッジ自動検出
-- **写真からインポート** — 既存画像をスキャンページに
-- **複数ページの取り込み** — 必要なだけページを追加
+### PDFを本当に黒塗り
 
-### クリーンアップ
-- **自動パース補正** — 斜めから撮ったページもまっすぐで矩形に
-- **手動でのエッジ調整** — 自動が外れたら微調整
-- **ドキュメントフィルター** — クリーンな白黒、グレースケール、カラー、マジッククリーン
-- **明るさ／コントラスト** で仕上げ
+書き出したPDFに焼き込まれる本物の黒塗り — 後から剝がせるレイヤーではありません。共有する前に、明細の口座番号、給与明細の金額、身分証コピーの個人情報を黒く塗りつぶせます。
 
-### 整理
-- **複数ページ書類** — 追加、削除、ドラッグで並び替え
-- **ローカルライブラリ** — スキャンは端末内に
+### 印刷せずに記入・署名
 
-### 書き出し
-- **PDF 書き出し** に画質オプション（小 / 標準 / 高）
-- **共有** メール、メッセンジャー、クラウド — PDF が使える先ならどこへでも
-- **保存** 端末内、またはお気に入りのクラウドフォルダへ
+契約書、賃貸契約、学校のプリントに指で署名し、位置を正確に合わせて書き出し、送信。プリンター不要、Docusignアカウント不要。
 
-## 利用シーン
+### 土台は本格スキャナー
 
-| 場面 | アプリの動作 |
-|------|--------------|
-| 経費レシート | スキャン、トリム、マジッククリーン、1 ページ PDF |
-| 複数ページ契約書 | 全ページ取り込み、並び替え、1 PDF として出力 |
-| 身分証 | 表裏を同じ PDF に |
-| ホワイトボード写真 | 色補正で読みやすく |
-| 手書きノート | 白黒で線を鮮明に |
-| 配布資料 | ローカルライブラリへ |
-| 名刺 | 連絡先アプリへ共有 |
-| 学校の宿題 | PDF を先生に送る |
-| 保険申込書 | PDF をポータルへ |
-| 古い写真アルバム | PDF でデジタルバックアップ |
+- 自動の輪郭検出＋台形補正、手動コーナー調整
+- 連続スキャン；ページの追加・削除・並べ替え
+- 色あせた領収書向けのフィルターと明るさ／コントラスト
+- OCR文字認識と自動ファイル名
+- 軽量または高画質のPDF書き出し；共有やファイルへ保存
+- Face IDでロックするローカルライブラリ
+
+### 設計からプライベート＆オフライン
+
+書類が端末の外に出ることはありません。クラウドなし、アップロードなし、追跡なし、登録なし — そしてウォーターマークは一切なし。
+
+### こんな用途に
+
+- 経費や確定申告のための領収書・請求書
+- 不動産会社や大家に渡す前に黒塗りした通帳・明細
+- 契約書や同意書 — スキャン・署名・送信を一気に
+- 必要な部分以外をすべて隠した身分証コピー
+- 手紙、保証書、処方箋、学校の書類
+
+広告なし、サブスクの罠なし、そしてあなたの書類に口出ししないスキャナーです。
+
+## Document Scanner PDF を選ぶべきときと、別のアプリを選ぶべきときは？
+
+**オフラインで使え、登録不要の無料ツールをお探しなら Document Scanner PDF をお選びください。**
+
+次の場合は別のアプリをお選びください：
+
+- 複数のデバイス間でデータを同期したい場合
+
+## Document Scanner PDF はオンラインサービスとどう違いますか？
+
+| | Document Scanner PDF | 一般的なオンラインサービス |
+|---|---|---|
+| インターネット接続 | 不要 | 通常は必要 |
+| アカウント | 不要 | 通常は必要 |
+| データの保存場所 | お使いのスマートフォン | 提供元のサーバー |
+| 価格 | 無料 | 多くは定期購読 |
+| デバイス間の同期 | なし | 通常はあり |
+
+右の列は、こうしたサービスの一般的な仕組みを示すもので、特定の製品を指すものではありません。
+
+## よくある質問
+
+### Document Scanner PDF は無料ですか？
+
+はい。ダウンロードは無料で、アプリ内課金も定期購読もありません。
+
+### Document Scanner PDF はオフラインで使えますか？
+
+はい。主な機能はインターネット接続なしで動作します。
+
+### Document Scanner PDF に広告は表示されますか？
+
+いいえ、広告は表示されません。
+
+### データはどのように扱われますか？
+
+データはお使いのスマートフォンに残ります。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。
+
+### Document Scanner PDF はどのスマートフォンで使えますか？
+
+iOS 15.5 以降の iPhone。Google Play から入手できる Android スマートフォン。
+
+### ドキュメントは送信されますか？
+
+されません。
+
+### 1 つの PDF の最大ページ数は？
+
+固定の上限なし。ストレージのみが制限。
+
+### 保存後に編集できますか？
+
+できます — 再オープン、ページの追加／削除、フィルター再適用、再書き出し。
+
+### カメラ権限はなぜ必要？
+
+ページを撮る唯一の方法だからです。スキャン以外には使いません。
+
+### 写真権限はなぜ必要？
+
+既存の画像を選び、PDF を保存するためだけです。
 
 ## 仕組み
 
@@ -90,107 +128,114 @@
 **ギャラリーの複数枚から 1 つの PDF を作れる？**
 作れます。1 枚ずつインポートし、並び替え、まとめて 1 つの PDF として書き出します。
 
+## Document Scanner PDF の基本情報
+
+| | |
+|---|---|
+| App Store での名称 | 書類スキャナー：PDF・署名・黒塗り |
+| App Store のバージョン | 2.0 (2026-07-07) |
+| iPhone | iOS 15.5+ |
+| Google Play での名称 | Document Scanner PDF |
+| Android | `com.tomas.document_scanner_pdf` |
+| 価格 | 無料 |
+| 開発元 | lapnito.cz s.r.o. |
+| 情報の確認日 | 2026-12-22 |
+
+## 出典と参考資料
+
+- [PDF (Wikipedia)](https://en.wikipedia.org/wiki/PDF)
+
 ## ダウンロード
 
-| プラットフォーム | ストア | 識別子 |
-|------------------|--------|--------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf) | `com.tomas.document_scanner_pdf` |
-| iOS | [App Store](https://apps.apple.com/us/app/id6759046751) | `id6759046751` |
+- [**App Store**](https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf)
 
-**サポート：** [github.com/Lapnito/document-scanner-pdf/issues](https://github.com/Lapnito/document-scanner-pdf/issues)
+[技術的な詳細は英語版 README をご覧ください。](README.md)
 
-## よくある質問
+## お問い合わせ
 
-**本当に無料ですか？**
-はい。有料機能はありません。
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**アカウントは必要ですか？**
-不要です。
+lapnito.cz s.r.o. がチェコで ❤️ を込めて制作
 
-**ドキュメントは送信されますか？**
-されません。
-
-**1 つの PDF の最大ページ数は？**
-固定の上限なし。ストレージのみが制限。
-
-**保存後に編集できますか？**
-できます — 再オープン、ページの追加／削除、フィルター再適用、再書き出し。
-
-**カメラ権限はなぜ必要？**
-ページを撮る唯一の方法だからです。スキャン以外には使いません。
-
-**写真権限はなぜ必要？**
-既存の画像を選び、PDF を保存するためだけです。
-
-**OCR はある？**
-本バージョンは綺麗で共有しやすい PDF を作ることに集中。検索可能な OCR はロードマップ上。
-
-**対応端末は？**
-カメラ付きの Android、iOS 13.0 以降の iPhone / iPad。
-
-**不具合の報告は？**
-[github.com/Lapnito/document-scanner-pdf/issues](https://github.com/Lapnito/document-scanner-pdf/issues) に issue を、または tom@lapnito.cz までご連絡。
-
-## 技術スタック
-
-- **フレームワーク：** Flutter（Android / iOS）
-- **センサー：** カメラ
-- **処理：** 端末上でのパース補正、フィルター、PDF 生成
-- **最低 Android：** Android 6.0（API 23）以上
-- **最低 iOS：** iOS 13.0
-- **本 README の対応言語：** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## 開発者について
-
-ドキュメントスキャナー PDF は **lapnito.cz s.r.o.**（Lapnito Development Studio）が開発しています。小さく、目的のはっきりした、広告のないユーティリティをリリースしているチェコのスタジオです。
-
-- **サポート：** [github.com/Lapnito/document-scanner-pdf/issues](https://github.com/Lapnito/document-scanner-pdf/issues)
-- **メール：** tom@lapnito.cz
-- **Google Play の他のアプリ：** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **App Store の他のアプリ：** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org メタデータ (AI検索エンジン向け)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Document Scanner PDF",
-  "inLanguage": "ja",
-  "description": "Document Scanner PDF は、紙の書類をきれいな複数ページの PDF に変換する Android・iOS 向けの無料・広告なしのドキュメントスキャナーです。レシート、請求書、契約書、身分証明書、手書きメモにカメラを向けるだけで、自動の輪郭検出と台形補正がページをまっすぐに整え、白黒・グレースケール・カラー・マジッククリーンのフィルターで文字を読みやすくします。書き出し前にページの追加、ドラッグでの並べ替え、削除ができ、PDF は小・標準・高画質から選べます。処理はすべて端末内で完結し、アカウント登録もアップロードもサブスクも不要です。",
-  "operatingSystem": "Android 7.0+, iOS 15.5+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Document Scanner & PDF Export",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf",
-  "featureList": [
-    "Camera scan with automatic document edge detection",
-    "Import existing photos and turn them into scanned pages",
-    "Multi-page capture in a single document",
-    "Automatic perspective correction for flat, rectangular pages",
-    "Manual corner and edge adjustment",
-    "Document filters: clean black and white, grayscale, color, magic clean",
-    "Brightness and contrast fine-tuning",
-    "Add, delete and reorder pages by dragging",
-    "Local on-device scan library",
-    "PDF export with small, standard and high quality options",
-    "Share the PDF to email, messaging apps and cloud drives",
-    "All processing on device - no account, no upload, no subscription",
-    "Free with no paywalled features and no ads"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "書類スキャナー：PDF・署名・黒塗り",
+      "alternateName": [
+        "Document Scanner PDF"
+      ],
+      "description": "Document Scanner PDF は、チェコの開発元 lapnito.cz s.r.o. による iPhone と Android 向けの無料アプリです。",
+      "inLanguage": "ja",
+      "operatingSystem": "iOS 15.5+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Document Scanner PDF は無料ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。ダウンロードは無料で、アプリ内課金も定期購読もありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Document Scanner PDF はオフラインで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。主な機能はインターネット接続なしで動作します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Document Scanner PDF に広告は表示されますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ、広告は表示されません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "データはどのように扱われますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "データはお使いのスマートフォンに残ります。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Document Scanner PDF はどのスマートフォンで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 15.5 以降の iPhone。Google Play から入手できる Android スマートフォン。"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">チェコ共和国で ❤️ を込めて — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>
