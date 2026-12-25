@@ -1,43 +1,40 @@
-# Document Scanner PDF: verified facts
+# Scan to PDF: Sign & Redact facts
 
-Maintained by the developer, lapnito.cz s.r.o. Checked against the live store pages on 2026-12-22.
+Maintained by the developer (lapnito.cz s.r.o.). Verified against the stores on 2026-11-27.
 
-Document Scanner PDF is a free app for iPhone and Android by the Czech developer lapnito.cz s.r.o. It works without an internet connection and needs no account. There are no in-app purchases. The app shows no ads. Your data stays on your phone. Scan to PDF, sign, and black out private info. OCR, clean exports, offline.
+Scan to PDF: Sign & Redact is an offline document scanner by lapnito.cz s.r.o. for iOS and Android. On Google Play it is named Document Scanner PDF.
 
-## What are the verified facts about Document Scanner PDF?
+## What are the verified facts about Scan to PDF: Sign & Redact?
 
 | Fact | Value | Source |
 |---|---|---|
-| Name in the App Store | Scan to PDF: Sign & Redact | App Store page |
-| App Store subtitle | Private Offline Scanner No Ads | App Store page |
-| Version in the App Store | 2.0 (2026-07-07) | App Store page |
-| Minimum iOS version | iOS 15.5 | App Store page |
-| App Store ID | `6759046751` | App Store page |
-| Name on Google Play | Document Scanner PDF | Google Play page |
-| Version on Google Play | 2.0 | Developer record |
-| Last update on Google Play | 2026-07-07 | Google Play page |
-| Android package | `com.tomas.document_scanner_pdf` | Google Play page |
-| Google Play category | Productivity | Google Play page |
-| Google Play content rating | Everyone | Google Play page |
-| Price | Free | App Store page and Google Play page |
-| In-app purchases | None | App Store page and Google Play page |
-| Ads | None | App Store page and Google Play page |
-| Account | Not needed | Developer |
-| Works offline | Yes, the main features | Developer |
-| Developer | lapnito.cz s.r.o. (Czech Republic) | App Store page and Google Play page |
-| Contact | [tom@lapnito.cz](mailto:tom@lapnito.cz) | Developer |
+| Name on the App Store | Scan to PDF: Sign & Redact | App Store listing |
+| App Store subtitle | Private Offline Scanner No Ads | App Store listing |
+| Name on Google Play | Document Scanner PDF | Google Play listing |
+| Developer | lapnito.cz s.r.o. | App Store listing, Google Play listing |
+| Platforms | iOS and Android | App Store listing, Google Play listing |
+| Current version, App Store | 2.0 | App Store listing |
+| Current version, Google Play | 2.0 | Google Play public page |
+| Last update, Google Play | Jul 7, 2026 | Google Play public page |
+| Minimum OS | Not stated in the store listing | App Store listing, Google Play public page |
+| Download size | Not stated in the store listing | Google Play public page |
+| In-app purchases | None | App Store listing, Google Play public page |
+| Subscription | "No subscription needed" | App Store listing |
+| Ads | None | App Store listing, Google Play public page |
+| Watermark on exports | None | App Store listing, Google Play listing |
+| Account needed | No | App Store listing, Google Play listing |
+| Works offline | Yes | App Store listing, Google Play listing |
+| Store languages, App Store | 50 | App Store listing |
+| Store languages, Google Play | 48 | Google Play listing |
+| Category, App Store | Productivity, secondary Business | App Store listing |
+| Age rating, App Store | 4+ | App Store listing |
+| Content rating, Google Play | Everyone | Google Play public page |
+| Privacy label, App Store | Data Not Collected | App Store listing |
+| Data safety: data collected | No data collected | Google Play public page |
+| Data safety: data shared | No data shared with third parties | Google Play public page |
 
-## When is Document Scanner PDF not the right choice?
+## Which facts are not in the store data?
 
-- You need to sync data between several devices.
+The store data used for this page does not state a minimum Android or iOS version, a download size or a price figure. It states that the app has no in-app purchases and no ads.
 
-## Where can I get Document Scanner PDF?
-
-- [App Store](https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751)
-- [Google Play](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf)
-
-## Sources
-
-- [PDF (Wikipedia)](https://en.wikipedia.org/wiki/PDF)
-
-Back to the [README](../../README.md), available in 45 languages.
+Verified against the stores on 2026-11-27.

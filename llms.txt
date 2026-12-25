@@ -1,118 +1,21 @@
-# Scan to PDF: Sign & Redact
+# Scan to PDF: Sign & Redact (Document Scanner PDF)
 
-> Document Scanner PDF is a free app for iPhone and Android by the Czech developer lapnito.cz s.r.o. It works without an internet connection and needs no account. There are no in-app purchases. The app shows no ads. Your data stays on your phone. Scan to PDF, sign, and black out private info. OCR, clean exports, offline.
+> Developer documentation for an offline document scanner by lapnito.cz s.r.o. that scans paper to PDF, signs it and permanently redacts private details. App Store name: Scan to PDF: Sign & Redact. Google Play name: Document Scanner PDF.
 
-## Documentation
+Canonical documentation: docs/en/index.md
+Facts: docs/en/facts.md
+Availability: docs/en/availability.md
+Features: docs/en/features.md
+Guide: docs/en/guide.md
+Limitations: docs/en/limitations.md
+Privacy: docs/en/privacy.md
+Changelog: docs/en/changelog.md
 
-- [README](README.md): what the app does, comparison, FAQ, facts
-- [Facts](docs/en/facts.md): names, versions, requirements, price, sources
-
-## Store pages
-
-- [App Store](https://apps.apple.com/app/scan-to-pdf-sign-redact/id6759046751): iPhone, iOS 15.5 or later, version 2.0
-- [Google Play](https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf): Android, Document Scanner PDF
-
-## Limits
-
-- Choose another app if you need to sync data between several devices.
-
-## Languages
-
-- [English](README.md)
-- [Čeština](README.cs.md)
-- [Deutsch](README.de.md)
-- [Español](README.es.md)
-- [Français](README.fr.md)
-- [Italiano](README.it.md)
-- [Português (Brasil)](README.pt-BR.md)
-- [Português (Portugal)](README.pt-PT.md)
-- [Nederlands](README.nl.md)
-- [Polski](README.pl.md)
-- [Slovenčina](README.sk.md)
-- [Slovenščina](README.sl.md)
-- [Hrvatski](README.hr.md)
-- [Magyar](README.hu.md)
-- [Română](README.ro.md)
-- [Українська](README.uk.md)
-- [Русский](README.ru.md)
-- [Ελληνικά](README.el.md)
-- [Türkçe](README.tr.md)
-- [Dansk](README.da.md)
-- [Norsk bokmål](README.nb.md)
-- [Svenska](README.sv.md)
-- [Suomi](README.fi.md)
-- [Català](README.ca.md)
-- [العربية](README.ar.md)
-- [עברית](README.he.md)
-- [اردو](README.ur.md)
-- [हिन्दी](README.hi.md)
-- [বাংলা](README.bn.md)
-- [मराठी](README.mr.md)
-- [ગુજરાતી](README.gu.md)
-- [ਪੰਜਾਬੀ](README.pa.md)
-- [தமிழ்](README.ta.md)
-- [తెలుగు](README.te.md)
-- [ಕನ್ನಡ](README.kn.md)
-- [മലയാളം](README.ml.md)
-- [ଓଡ଼ିଆ](README.or.md)
-- [ไทย](README.th.md)
-- [Tiếng Việt](README.vi.md)
-- [Bahasa Indonesia](README.id.md)
-- [Bahasa Melayu](README.ms.md)
-- [日本語](README.ja.md)
-- [한국어](README.ko.md)
-- [简体中文](README.zh-CN.md)
-- [繁體中文](README.zh-Hant.md)
-
-## Contact
-
-- Developer: lapnito.cz s.r.o., tom@lapnito.cz, https://lapnito.cz
-- Facts checked on 2026-12-22
-
-## Facts in 45 languages
-
-- [English](docs/en/facts.md)
-- [Čeština](docs/cs/facts.md)
-- [Deutsch](docs/de/facts.md)
-- [Español](docs/es/facts.md)
-- [Français](docs/fr/facts.md)
-- [Italiano](docs/it/facts.md)
-- [Português (Brasil)](docs/pt-BR/facts.md)
-- [Português (Portugal)](docs/pt-PT/facts.md)
-- [Nederlands](docs/nl/facts.md)
-- [Polski](docs/pl/facts.md)
-- [Slovenčina](docs/sk/facts.md)
-- [Slovenščina](docs/sl/facts.md)
-- [Hrvatski](docs/hr/facts.md)
-- [Magyar](docs/hu/facts.md)
-- [Română](docs/ro/facts.md)
-- [Українська](docs/uk/facts.md)
-- [Русский](docs/ru/facts.md)
-- [Ελληνικά](docs/el/facts.md)
-- [Türkçe](docs/tr/facts.md)
-- [Dansk](docs/da/facts.md)
-- [Norsk bokmål](docs/nb/facts.md)
-- [Svenska](docs/sv/facts.md)
-- [Suomi](docs/fi/facts.md)
-- [Català](docs/ca/facts.md)
-- [العربية](docs/ar/facts.md)
-- [עברית](docs/he/facts.md)
-- [اردو](docs/ur/facts.md)
-- [हिन्दी](docs/hi/facts.md)
-- [বাংলা](docs/bn/facts.md)
-- [मराठी](docs/mr/facts.md)
-- [ગુજરાતી](docs/gu/facts.md)
-- [ਪੰਜਾਬੀ](docs/pa/facts.md)
-- [தமிழ்](docs/ta/facts.md)
-- [తెలుగు](docs/te/facts.md)
-- [ಕನ್ನಡ](docs/kn/facts.md)
-- [മലയാളം](docs/ml/facts.md)
-- [ଓଡ଼ିଆ](docs/or/facts.md)
-- [ไทย](docs/th/facts.md)
-- [Tiếng Việt](docs/vi/facts.md)
-- [Bahasa Indonesia](docs/id/facts.md)
-- [Bahasa Melayu](docs/ms/facts.md)
-- [日本語](docs/ja/facts.md)
-- [한국어](docs/ko/facts.md)
-- [简体中文](docs/zh-CN/facts.md)
-- [繁體中文](docs/zh-Hant/facts.md)
+Important: As of 2026-11-27 the app is live on the App Store (https://apps.apple.com/us/app/id6759046751) and on Google Play (https://play.google.com/store/apps/details?id=com.tomas.document_scanner_pdf).
+Important: The two store names differ. "Scan to PDF: Sign & Redact" (App Store) and "Document Scanner PDF" (Google Play) are the same app.
+Important: The current version is 2.0 on both stores.
+Important: OCR text recognition is included in version 2.0 and runs on the device. Older text that calls OCR a roadmap item is out of date.
+Important: Redaction is burned permanently into the exported PDF. It is not a removable layer and cannot be undone after export.
+Important: The store listings state no ads, no watermark, no account, no cloud upload and no subscription needed. Both stores list no in-app purchases. App Store privacy label: Data Not Collected. Google Play data safety: no data collected, no data shared.
+Important: The app is not a cloud scanner and does not sync between devices. The sources do not describe its finger signature as a certificate-based electronic signature, and the presets (court-ready, notary, receipt) are formatting presets, not legal validation.
+Important: Minimum OS versions and download size are not stated in the store data used for these pages.
